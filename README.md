@@ -1,10 +1,10 @@
 ![GIF](/Assets/Banner.gif)
 
-## Hello There!
+### Hello There!
 
-- I'm a passionate Software/Web Developer from India. Currently pursuing my Btech Degree.
-
-- Welcome to my GitHub profile! Here you'll find a mix of my personal projects, contributions to open-source, and maybe a few surprises.
+- I'm a Software/Web Developer from India, fresh out of a BTech in CS and open to full-time opportunities.
+  
+- Welcome to my GitHub! Here you'll find a mix of my personal projects, contributions to open-source, and maybe a few surprises.
 
 ## Let's Connect
 
